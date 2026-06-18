@@ -303,6 +303,19 @@ The scope is intentionally strict: every tool below has a `github.com` repositor
 
 ---
 
+#### [Future AGI](https://github.com/future-agi/future-agi)
+> **Description:** Open-source platform that runs the whole AI-agent feedback loop in one place: simulate an agent against realistic scenarios, route its calls through a built-in LLM gateway, guard them at runtime, evaluate every step of the execution path, and trace it all with OpenTelemetry-native instrumentation across 50+ frameworks - then feed those traces and eval results back into prompt and agent optimization, so each version improves on the last. Everything stays inspectable and runs self-hosted under Apache-2.0 or as managed Cloud.
+
+- **GitHub:** [github.com/future-agi/future-agi](https://github.com/future-agi/future-agi)
+- **Stars:** 1,176 ⭐
+- **Language:** Python
+- **License:** Apache-2.0
+- **Last Commit:** 2026-06-17
+- **Category:** observability, evals, guardrails, optimization
+- **Best for:** simulating, evaluating, tracing, and guardrailing LLM and agent apps
+
+---
+
 ### Retrieval and Vector Infrastructure
 
 #### [Haystack](https://github.com/deepset-ai/haystack)
