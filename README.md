@@ -238,6 +238,21 @@ The scope is intentionally strict: every tool below has a `github.com` repositor
 
 ### Evaluation and Observability
 
+
+#### [NeoMundi Agentic Metrology](https://github.com/neomundi-io/n8n-nodes-neomundi)
+> **Description:** Build ordered mission manifests from n8n workflow steps and compare observations across passes.
+
+- **GitHub:** https://github.com/neomundi-io/n8n-nodes-neomundi
+- **Stars:** 0
+- **Language:** TypeScript
+- **License:** MIT
+- **Last Commit:** 2026-12-29
+- **Category:** evaluation and observability
+- **Best for:** comparing repeated n8n mission runs locally
+
+---
+
+
 #### [Langfuse](https://github.com/langfuse/langfuse)
 > **Description:** Langfuse describes itself as an open source LLM engineering platform that combines observability, prompt management, metrics, evaluations, datasets, and playground workflows. The README focuses on tracing model calls, logging prompt and response data, managing prompt versions, scoring outputs, and integrating with common SDKs such as LangChain, OpenAI, LiteLLM, and OpenTelemetry. It is one of the most complete GitHub-first options for teams that want visibility across development and production. GitHub metadata shows a large TypeScript repository with strong adoption, active maintenance, and a repository-declared license categorized by GitHub as `Other`.
 
